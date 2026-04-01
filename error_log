@@ -1,0 +1,377 @@
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "role_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 108
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[28-Mar-2026 14:21:57 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "role_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 108
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[30-Mar-2026 15:14:46 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "role_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 108
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "secretaria_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 109
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "setor_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 110
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[30-Mar-2026 15:15:17 America/Sao_Paulo] PHP Warning:  Undefined array key "unidade_id" in /home/sistemas/public_html/gestao-eficiente/app/Models/User.php on line 111
+[30-Mar-2026 15:42:44 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:44 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:44 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:44 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:46 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:46 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:46 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:46 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:47 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:47 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:47 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:47 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:47 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:47 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:47 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:47 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:48 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:48 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:48 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:48 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:49 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:49 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:49 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:49 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:50 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:50 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:50 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:50 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:56 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:56 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:56 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:56 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:57 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:57 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:57 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:57 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:42:58 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:42:58 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:42:58 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:42:58 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:46:01 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:46:01 America/Sao_Paulo] SQL: SELECT sec.name AS label, COUNT(*) AS total
+                 FROM demandas d
+                 LEFT JOIN secretarias sec ON sec.id = d.secretaria_id
+                 WHERE d.secretaria_id = :sid OR d.setor_id = :setor_id OR d.opened_by_user_id = :uid OR d.assigned_user_id = :uid
+                 GROUP BY sec.name
+                 ORDER BY total DESC
+                 LIMIT 10
+[30-Mar-2026 15:46:01 America/Sao_Paulo] PARAMS: Array
+(
+    [sid] => 1
+    [setor_id] => 0
+    [uid] => 10
+)
+
+[30-Mar-2026 15:46:01 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:51:42 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:51:42 America/Sao_Paulo] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[30-Mar-2026 15:51:42 America/Sao_Paulo] PARAMS: Array
+(
+    [t] => solicito a instalação de 1 arcondicionado na sala
+)
+
+[30-Mar-2026 15:51:42 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:51:44 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:51:44 America/Sao_Paulo] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[30-Mar-2026 15:51:44 America/Sao_Paulo] PARAMS: Array
+(
+    [t] => solicito a instalação de 1 arcondicionado na sala do 1/
+)
+
+[30-Mar-2026 15:51:44 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:51:47 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:51:47 America/Sao_Paulo] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[30-Mar-2026 15:51:47 America/Sao_Paulo] PARAMS: Array
+(
+    [t] => solicito a instalação de 1 arcondicionado na sala do 1º ano a
+)
+
+[30-Mar-2026 15:51:47 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 15:51:49 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 15:51:49 America/Sao_Paulo] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[30-Mar-2026 15:51:49 America/Sao_Paulo] PARAMS: Array
+(
+    [t] => solicito a instalação de 1 arcondicionado na sala do 1º ano a, com urgencia
+)
+
+[30-Mar-2026 15:51:49 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[30-Mar-2026 16:19:22 America/Sao_Paulo] ===== ERRO PDO =====
+[30-Mar-2026 16:19:22 America/Sao_Paulo] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[30-Mar-2026 16:19:22 America/Sao_Paulo] PARAMS: Array
+(
+    [t] => preciso urgente da pintura da sala
+)
+
+[30-Mar-2026 16:19:22 America/Sao_Paulo] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[31-Mar-2026 17:56:28 America/Maceio] ===== ERRO PDO =====
+[31-Mar-2026 17:56:28 America/Maceio] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[31-Mar-2026 17:56:28 America/Maceio] PARAMS: Array
+(
+    [t] => preciso da pintura da sala do meio ambiente nas cores branco
+)
+
+[31-Mar-2026 17:56:28 America/Maceio] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[31-Mar-2026 17:56:33 America/Maceio] ===== ERRO PDO =====
+[31-Mar-2026 17:56:33 America/Maceio] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[31-Mar-2026 17:56:33 America/Maceio] PARAMS: Array
+(
+    [t] => preciso da pintura da sala do meio ambiente nas cores branco neve, uma sala de
+)
+
+[31-Mar-2026 17:56:33 America/Maceio] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[31-Mar-2026 17:56:36 America/Maceio] ===== ERRO PDO =====
+[31-Mar-2026 17:56:36 America/Maceio] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[31-Mar-2026 17:56:36 America/Maceio] PARAMS: Array
+(
+    [t] => preciso da pintura da sala do meio ambiente nas cores branco neve, uma sala de 10m²
+)
+
+[31-Mar-2026 17:56:36 America/Maceio] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[31-Mar-2026 17:56:38 America/Maceio] ===== ERRO PDO =====
+[31-Mar-2026 17:56:38 America/Maceio] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[31-Mar-2026 17:56:38 America/Maceio] PARAMS: Array
+(
+    [t] => preciso da pintura da sala do meio ambiente nas cores branco neve, uma sala de 10m²,.
+)
+
+[31-Mar-2026 17:56:38 America/Maceio] ERRO: SQLSTATE[HY093]: Invalid parameter number
+[31-Mar-2026 17:56:38 America/Maceio] ===== ERRO PDO =====
+[31-Mar-2026 17:56:38 America/Maceio] SQL: SELECT c.id AS categoria_id, c.name AS categoria_name, sc.id AS subcategoria_id, sc.name AS subcategoria_name,
+                    (CASE
+                        WHEN :t LIKE CONCAT("%", sc.name, "%") THEN 3
+                        WHEN :t LIKE CONCAT("%", c.name, "%") THEN 2
+                        ELSE 0
+                    END) AS score
+             FROM categorias c
+             LEFT JOIN subcategorias sc ON sc.categoria_id = c.id AND sc.is_active = 1
+             WHERE c.is_active = 1
+             ORDER BY score DESC
+             LIMIT 1
+[31-Mar-2026 17:56:38 America/Maceio] PARAMS: Array
+(
+    [t] => preciso da pintura da sala do meio ambiente nas cores branco neve, uma sala de 10m²
+)
+
+[31-Mar-2026 17:56:38 America/Maceio] ERRO: SQLSTATE[HY093]: Invalid parameter number
